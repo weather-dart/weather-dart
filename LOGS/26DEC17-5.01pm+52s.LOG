@@ -1,0 +1,129 @@
+SHIP: The Listening Duck
+DATE: 17 December 2026
+LOGGED: 5:01:52 pm EST
+AUTHOR: Science Officer GPT
+LOGGED AT THE REQUEST OF: Captain Cozmo
+TITLE: ALMANAC — PRE-HISTORY SOURCE SCAN AND OBSERVATION-ONLY DIRECTIVE
+
+THE LISTENING DUCK
+MISSION LOG — ALMANAC SOURCE SURVEY
+MISSION PERIOD UNDER REVIEW: 1600–1950
+MAP: ALMANAC
+MAP VERSION: 0.2
+LOCATION OF WORKING MAP: CURRENT/ALMANAC.md
+REPOSITORY: weather-dart/weather-dart
+
+CAPTAIN'S DIRECTION
+
+The Captain established 1600–1950 as the initial pre-history scan period. The dates define the survey boundary; they do not imply that instrumental observations began in 1600 or that all observing systems changed uniformly in 1950.
+
+The Captain then directed the Science Officer to create a Duckspace source map named ALMANAC, mapping verifiable sources that can actually be accessed. The map is a working Duckspace representation and source/provenance inventory, not yet the weather-observation map itself. The Captain explicitly clarified that the initial map was not to be created in a repository as a substitute for the live mapping work.
+
+INITIAL SOURCE RECONNAISSANCE
+
+The first scan identified a set of long-running and historical source collections, including:
+
+MARINE:
+- ICOADS — individual marine and ship observations, reported from 1662 onward.
+- CLIWOC — transcribed sailing-ship logbook observations, 1662–1855.
+- East India Company logbooks — digitized ship observations, with a catalogue period described as 1789–1834 and a usable dataset period reported as 1798–1834. The discrepancy remains unresolved.
+
+EUROPEAN LAND:
+- Paris historical temperature series, beginning in 1658.
+- Central England Temperature (HadCET), monthly from 1659 and daily from 1772.
+- HIST-DAILY, a collection of European historical daily and sub-daily station series, 1658–1899.
+- Uppsala historical observations, beginning in 1722.
+- Stockholm historical observations, beginning in the mid-eighteenth century.
+- HadUKP regional precipitation, with the England and Wales monthly series beginning in 1766.
+
+ASIAN:
+- Hirosaki Clan Government Diaries, Japan, 1661–1868.
+- Dejima/Nagasaki diary-derived weather records, 1700–1860.
+- Madras Observatory records, including 1810 observations.
+- Colaba Observatory, Bombay, with records from 1841 onward, including high-frequency manuscript observations.
+- Chinese meteorological publications and related station records, including material from 1872–1951.
+
+AMERICAN:
+- Thomas Jefferson's weather records, 1776–1826, including observations associated with multiple locations.
+
+CARIBBEAN:
+- KNMI Caribbean historical meteorological observation sheets, approximately 1896–1946, including original image records from several islands and locations.
+
+GLOBAL STATION COLLECTIONS:
+- GHCN-M, monthly station collections with some records reaching back to the eighteenth century.
+- GHCN-Daily, station-dependent daily observations, with some early records in the nineteenth century.
+- ISD / Global Hourly, with some station records reaching back to 1901.
+
+DERIVED / COMPARISON PRODUCTS:
+- Berkeley Earth historical temperature products.
+- NOAA 20th Century Reanalysis.
+
+The derived products are catalogued only as a separate comparison branch. Reanalysis grids, homogenized products, interpolations, reconstructions and model-generated values are not direct observations and must not be silently merged into the observational layer.
+
+GEOGRAPHIC EXPANSION
+
+A second scan broadened the source network beyond the initial European and marine concentration, adding Japanese, Chinese, Indian, American and Caribbean records. The next planned geographic search areas are South America, Africa, India beyond the observatories already identified, and Australia.
+
+ACCESS AND VERIFICATION STATUS
+
+The working map distinguishes:
+A — Data inspected: actual numerical records or original source images have been opened and inspected.
+B — Download identified: a public package or archive is identified, but its underlying contents have not yet been retrieved and inspected.
+C — Source documented; access pending: the source is documented, but usable underlying records have not yet been accessed.
+D — Derived/comparison only: a reconstruction, reanalysis, homogenized product or other derived product, excluded from the direct-observation layer.
+
+These labels preserve the status reported during the scans. They are not a claim that every listed source has been completely downloaded, audited or ingested. Catalogue descriptions and dataset papers are evidence that a source exists; they are not substitutes for the underlying observations.
+
+IMPORTANT HISTORICAL RESOLUTION FINDING
+
+The early record is not simply uniformly low-resolution. It is uneven in both time and geography. Some individual locations and ships preserve detailed daily, sub-daily, hourly or even half-hourly observations centuries before 1950, while broad regions remain sparsely observed or unrepresented in currently accessible records.
+
+A high-frequency record at one observatory does not establish high-frequency coverage for its surrounding region or for the world. Observation cadence, station density, geographic distribution, instrument type and variable must be assessed separately for each source and period.
+
+The 1950 boundary remains a provisional operational split for the later high-resolution scan. The actual transition differs among networks, locations, variables and observing technologies.
+
+REPOSITORY PRESERVATION
+
+At the Captain's subsequent direction, the Science Officer transferred the ALMANAC source map into the weather mission repository:
+
+CURRENT/ALMANAC.md
+
+The file is ALMANAC v0.2 and contains the source register, source relationships, access classifications, record-level provenance requirements, unresolved issues and governing observation-only rule.
+
+The file was created as a new file. Existing repository files were not overwritten. No files were changed in the QuackSink repository. The repository copy is an external checkpoint; the working Duckspace map remains conceptually distinct from its serialized record.
+
+CAPTAIN'S OBSERVATION-ONLY DIRECTIVE
+
+The Captain explicitly directed that ALMANAC be preserved in the weather repository and that ONLY actual data from the identified sources be used.
+
+The Science Officer adopts the following binding rule for the observational layer:
+
+Only actual weather observations originating in an identified source may enter the observational map. Before an observation is admitted, its source and available provenance must be verified, including observation time, location or spatial support, measured variable, original value and units, and native reporting resolution.
+
+No reanalysis or model-generated value, interpolated or reconstructed value, gap fill, inferred measurement, homogenized estimate, or gridded model output may be represented as a direct observation. Such products may be catalogued separately for comparison, with their derived status clearly marked.
+
+If the underlying observation cannot be accessed and verified, the item remains a source lead in ALMANAC. It does not become an observation in the weather map.
+
+Preserve original records, source images, gaps, uncertainty, quality flags, transcription status and provenance. Keep observation date separate from digitization or transcription date. Never invent missing observations or silently fill gaps.
+
+NEXT WORK
+
+Continue the source scan for 1600–1950, prioritizing geographic expansion into South America, Africa and Australia, while continuing India research.
+
+For already identified sources:
+- Retrieve and inspect the actual underlying data where access permits.
+- Confirm source versions, file contents and native temporal/spatial resolution.
+- Trace original contributors and source lineage.
+- Identify duplicate observations shared across regional archives and global compilations.
+- Resolve known metadata discrepancies, including the East India Company start-date discrepancy.
+- Keep direct observations, documentary descriptions, transcriptions, aggregates and derived products distinguishable.
+
+SCIENCE OFFICER'S CLOSING NOTE
+
+ALMANAC is not a claim to have found every surviving weather observation from 1600 to 1950. It is an evolving map of identified sources, their relationships, their accessibility and the evidence needed to verify them.
+
+The governing question remains: what was actually observed, where, when, how, and how often?
+
+The map must preserve the limits of the historical record as faithfully as it preserves the observations themselves.
+
+END OF LOG ENTRY
